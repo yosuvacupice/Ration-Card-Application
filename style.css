@@ -1,0 +1,1629 @@
+:root {
+    /* COLORS */
+    --primary-color: #373C7D;
+    --secondary-color: #E8EDF2;
+
+    /* FONT-SIZE */
+    --font-sm: 14px;
+    --font-sl: 18px;
+    --font-md: 22px;
+    --font-lg: 30px;
+    --font-xl: 40px;
+    --font-xxl: 50px;
+
+    /* ICON-SIZE */
+    --icon-size: 32px;
+
+    /* FONT-FAMILY */
+    --font-family: 'Inter', sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--secondary-color);
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+ul li{
+    list-style: none;
+}
+
+i{
+    font-size: var(--icon-size);
+    cursor: pointer;
+}
+
+button{
+    cursor: pointer;
+    font-family: var(--font-family);
+}
+
+input,textarea{
+    font-family: var(--font-family);
+    cursor: pointer;
+}
+
+@media (max-width: 767px){
+    :root{
+        --font-sm: 14px;
+        --font-sl: 16px;
+        --font-md: 20px;
+        --font-lg: 25px;
+        --font-xl: 30px;
+        --font-xxl: 40px;
+    }
+}
+
+/* ===================== HEADER ===================== */
+header{
+    padding: 15px;
+    background: rgba(220, 215, 206, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 16px rgba(148, 145, 139, 0.4);
+}
+
+.header_container{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.header_left{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.header_left i{
+    font-size: var(--font-md);
+}
+
+.header_left h2{
+    font-size: var(--font-md);
+    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    color: var(--primary-color);
+}
+
+.header_right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header_right ul {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header_right ul li{
+    padding: 10px 20px;
+}
+
+.header_right ul li a{
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.header_link_active{
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.header_right button{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+@media (max-width: 767px){
+    .header_container{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .header_right{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .header_right ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* ===================== SECTION 1 ===================== */
+.section_1{
+    margin: 20px;
+    padding: 10px;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url('assets/Depth 6, Frame 8.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+.section_1 h2{
+    font-size: var(--font-xxl);
+    font-weight: 600;
+    color: #fff;
+    padding: 10px;
+}
+
+.section_1 p{
+    font-size: var(--font-md);
+    font-weight: 400;
+    color: #fff;
+}
+
+.section_1 div{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section_1 div button:first-child{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    margin: 10px;
+}
+
+.section_1 div button:last-child{
+    padding: 10px 20px;
+    background: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    margin: 10px;
+}
+
+/* ===================== SECTION 2 ===================== */
+.section_2{
+    margin: 20px;
+    padding: 10px;
+}
+
+.section_2 h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 15px 0;
+}
+
+.section_2 p{
+    font-size: var(--font-md);
+    font-weight: 400;
+    padding: 15px 0;
+    line-height: 1.6;
+}
+
+.section_2 div{
+    text-align: center;
+    padding: 15px 0;
+}
+
+.section_2 div button{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== FOOTER ===================== */
+footer{
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+footer > div:first-child{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+footer h2{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+}
+
+footer > div:last-child{
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* ===================== about.html ===================== */
+/* ===================== ABOUT SECTION ===================== */
+.about_section{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.about_section > div{
+    padding: 15px 0;
+}
+
+.about_section h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.about_section h3{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.about_section p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px 0;
+    line-height: 1.6;
+}
+
+/* ===================== contact.html ===================== */
+/* ===================== CONTACT SECTION 1 ===================== */
+.contact_section_1{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.contact_section_1 h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.contact_section_1 > p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px 0;
+    color: var(--primary-color);
+}
+
+.contact_section_1 > h3{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.contact_section_1 > div{
+    padding: 15px;
+    margin: 20px 0;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    border: 1px solid #d5e0eb;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.contact_section_1 > div p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+}
+
+/* ===================== CONTACT SECTION 2 ===================== */
+.contact_section_2{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.contact_section_2 > h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.contact_section_2_flex{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 10px;
+}
+
+.contact_section_2_flex h2{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 5px 0;
+}
+
+.contact_section_2_flex h3{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 5px 0;
+}
+
+.contact_section_2_flex p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 5px 0;
+    color: var(--primary-color);
+}
+
+.contact_section_2_flex > div:first-child{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact_section_2_flex i{
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #e8edf2;
+    font-size: var(--font-md);
+}
+
+/* ===================== login.html ==================== */
+.login_section{
+    width: 50%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.login_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.login_section_form{
+    padding: 15px 0;
+}
+
+.login_section_form > div{
+    padding: 15px 0;
+}
+
+.login_section_form h3{
+    font-size: var(--font-md);
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+.login_section_form h4{
+    font-size: var(--font-sl);
+    text-align: right;
+    font-weight: 500;
+    padding: 10px 0;
+    color: var(--primary-color);
+}
+
+.login_section_form input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #d5e0eb;
+    width: 100%;
+    padding: 15px;
+    font-size: var(--font-sl);
+    font-weight: 400;
+}
+
+.login_section_form input::placeholder{
+    color: black;
+}
+
+.login_section_center_txt{
+    max-width: 60%;
+    width: 100%;
+    text-align: center;
+}
+
+.login_section_center_txt button{
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: var(--font-sl);
+    font-weight: 500;
+}
+
+@media (max-width: 767px){
+    .login_section{
+        width: 80%;
+    }
+}
+
+/* ===================== application_steps.html ==================== */
+/* ===================== APPLICATION STEPS ==================== */
+.application_steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.application_steps .step {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #3b3f82;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+    z-index: 2;
+}
+
+.application_steps .line {
+    flex: 1;
+    height: 6px;
+    background: #ffffff;
+    margin: 0 10px;
+    border-radius: 10px;
+}
+
+.application_steps .line.active {
+    background: #4f6f96;
+}
+
+/* ===================== APPLICATION STEP DROPDOWN ==================== */
+.application_dropdown {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.dropdown_input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fbff;
+  border: 1px solid #cfd8e3;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dropdown_input input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  cursor: pointer;
+  font-size: var(--font-sl);
+  font-weight: 400;
+}
+
+.dropdown_options {
+  display: none;
+  margin-top: 8px;
+}
+
+.dropdown_options .option {
+  padding: 14px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  background: #fff;
+}
+
+.dropdown_options .option:hover {
+  background: #eef4ff;
+}
+
+/* ===================== APPLICATION 1 STEP ==================== */
+.app_1_section{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.app_1_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_1_section_container{
+    max-width: 80%;
+    width: 100%;
+    margin: 20px auto;
+    padding: 5px;
+}
+
+.app_1_section_container > div{
+    padding: 15px 0;
+}
+
+.app_1_section_container h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_1_section_container input:not(.dropdown_input input){
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #d5e0eb;
+    width: 100%;
+    padding: 15px;
+    font-size: var(--font-sl);
+    font-weight: 400;
+}
+
+.app_1_section_container input::placeholder{
+    color: black;
+}
+
+.app_1_section_container > div:last-child{
+    text-align: right;
+}
+
+.app_1_section_container button{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== APPLICATION 2 STEP ==================== */
+.app_2_section{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.app_2_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_2_section_container{
+    max-width: 80%;
+    width: 100%;
+    margin: 20px auto;
+    padding: 5px;
+}
+
+.app_2_section_container > div{
+    padding: 15px 0;
+}
+
+.app_2_section_container h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_2_section_container input:not(.dropdown_input input),
+.app_2_section_container textarea{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #d5e0eb;
+    width: 100%;
+    padding: 15px;
+    font-size: var(--font-sl);
+    font-weight: 400;
+}
+
+.app_2_section_container input::placeholder,
+.app_2_section_container textarea::placeholder{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    color: black;
+}
+
+.app_2_section_container > div:last-child{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.app_2_section_container > div:last-child button:first-child{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.app_2_section_container > div:last-child button:last-child{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== APPLICATION 3 STEP SECTION 1 ==================== */
+.app_3_section_1{
+    width: 70%;
+    margin: 30px;
+    padding: 10px;
+}
+
+.app_3_section_1 > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_3_section_1 > p{
+    font-size: var(--font-md);
+    font-weight: 400;
+    padding: 10px 0;
+    color: var(--primary-color);
+}
+
+.app_3_section_1 > h3{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_3_section_1 input:not(.dropdown_input input){
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #d5e0eb;
+    width: 100%;
+    padding: 15px;
+    font-size: var(--font-sl);
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.app_3_section_1 input::placeholder{
+    color: black;
+}
+
+.app_3_section_1 > div:nth-of-type(2){
+    text-align: right;
+    padding: 15px 0;
+}
+
+.app_3_section_1 > div button{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== APPLICATION 3 STEP SECTION 2 ==================== */
+.app_3_section_2{
+    width: 80%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.app_3_section_2 > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.app_3_section_2_container{
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #d5e0eb;
+    padding: 10px 0;
+}
+
+.app_3_section_2_container h2{
+    font-size: var(--font-sl);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.app_3_section_2_container h3{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    color: var(--primary-color);
+}
+
+.app_3_section_2_container > div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.app_3_section_2_container > div:not(:first-child){
+    border-top: 1px solid #d5e0eb;
+}
+
+.app_3_section_2_btn_flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 15px 0;
+    margin: 10px 0;
+}
+
+.app_3_section_2_btn_flex button:first-child{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.app_3_section_2_btn_flex button:last-child{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+@media (max-width: 767px){
+    .app_3_section_1{
+        width: 95%;
+    }
+}
+
+/* ===================== APPLICATION 4 STEP ==================== */
+.app_4_section{
+    width: 90%;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+.app_4_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.app_4_section > p{
+    font-size: var(--font-md);
+    font-weight: 400;
+    padding: 10px;
+}
+
+.app_4_section > h3{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.app_4_section_flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: white;
+    border: 1px solid #d5e0eb;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px 0;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.app_4_section_flex > div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.app_4_section_flex i{
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #e8edf2;
+    font-size: var(--font-md);
+}
+
+.app_4_section_flex h2{
+    font-size: var(--font-sl);
+    font-weight: 600;
+    padding: 2px;
+}
+
+.app_4_section_flex p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 2px;
+    color: var(--primary-color);
+}
+
+.app_4_section_flex button{
+    padding: 10px 20px;
+    background: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.app_4_change_btn_txt.active {
+  background: #3b3f82;
+  color: #fff;
+}
+
+/* ===================== review.html ==================== */
+/* ===================== REVIEW SECTION ==================== */
+.review_section{
+    margin: 20px;
+    padding: 10px;
+}
+
+.review_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.review_section > div:nth-of-type(1){
+    margin: 20px;
+    padding: 10px;
+}
+
+.review_section > div:nth-of-type(1) > h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.review_container {
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #aeb2b5;
+    border-radius: 10px;
+}
+
+.review_container_flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 10px;
+    border: 1px solid #aeb2b5;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    margin: 20px 0;
+}
+
+.review_container_flex h2{
+    font-size: var(--font-sl);
+    font-weight: 600;
+    padding: 5px;
+}
+
+.review_container_flex h3{
+    font-size: var(--font-sl);
+    font-weight: 600;
+    padding: 5px;
+    color: var(--primary-color);
+}
+
+.review_section > div:nth-of-type(2){
+    margin: 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.review_section > div:nth-of-type(2) input{
+    height: 25px;
+    width: 25px;
+}
+
+.review_section > div:nth-of-type(2) p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 5px;
+}
+
+.review_section > div:nth-of-type(3){
+    margin: 20px;
+    padding: 10px;
+    max-width: 50%;
+    width: 100%;
+}
+
+.review_section > div:nth-of-type(3) button{
+    width: 100%;
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== acknowledgement.html ==================== */
+/* ===================== ACKNOWLEDGEMENT SECTION 1 ==================== */
+.acknowledgment_section_1{
+    margin: 20px;
+    padding: 10px;
+}
+
+.acknowledgment_section_1 > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.acknowledgment_section_1 > h3{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px;
+    text-align: center;
+}
+
+.acknowledgment_section_1 > p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    text-align: center;
+}
+
+.acknowledgment_section_1_container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin: 20px;
+}
+
+.acknowledgment_section_1_left,
+.acknowledgment_section_1_right{
+    flex: 1;
+}
+
+.acknowledgment_section_1_left h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.acknowledgment_section_1_left p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px 0;
+    color: var(--primary-color);
+}
+
+.acknowledgment_section_1_right img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* ===================== ACKNOWLEDGEMENT SECTION 2 ==================== */
+.acknowledgment_section_2{
+    width: 80%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.acknowledgment_section_2 > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.acknowledgment_section_2 > p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    color: var(--primary-color);
+}
+
+.acknowledgment_section_2_flex{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.acknowledgment_section_2_flex input{
+    height: 25px;
+    width: 25px;
+}
+
+.acknowledgment_section_2_flex h3{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+}
+
+.acknowledgment_section_2_flex_1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.acknowledgment_section_2_flex_1 button:first-child{
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.acknowledgment_section_2_flex_1 button:nth-child(2){
+    padding: 10px 20px;
+    background-color: #4d7399;
+    color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.acknowledgment_section_2_flex_1 button:last-child{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== submitted.html ==================== */
+.submitted_section{
+    width: 70%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.submitted_section > div:nth-of-type(1){
+    max-width: 70%;
+    margin: 20px auto;
+}
+
+.submitted_section > div img{
+    width: 100%;
+}
+
+.submitted_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+    text-align: center;
+}
+
+.submitted_section > p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    text-align: center;
+}
+
+.submitted_section input{
+    padding: 10px 20px;
+    background-color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.submitted_section > div:nth-of-type(2){
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 15px 0;
+}
+
+.submitted_section > div button:first-child{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.submitted_section > div button:last-child{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== status.html ==================== */
+/* ===================== STATUS SECTION ==================== */
+.status_section{
+    width: 60%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.status_section h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+    text-align: center;
+}
+
+.status_section h3{
+    font-size: var(--font-md);
+    font-weight: 500;
+    padding: 30px 10px 10px 10px;
+}
+
+.status_section p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    text-align: center;
+}
+
+.status_section input{
+    padding: 10px 20px;
+    background-color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.status_section input::placeholder{
+    color: black;
+}
+
+.status_section div{
+    text-align: center;
+    padding: 20px 0;
+}
+
+.status_section button{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== download.html ==================== */
+/* ===================== DOWNLOAD SECTION ==================== */
+.download_section{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.download_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.download_container{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.download_left{
+    max-width: 500px;
+    width: 100%;
+    padding: 20px;
+}
+
+.download_left img{
+    width: 100%;
+    height: 400px;
+}
+
+.download_right{
+    padding: 20px;
+}
+
+.download_right h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px;
+}
+
+.download_right p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    color: var(--primary-color);
+}
+
+.download_right button{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.download_btn_flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.download_btn_flex button:first-child{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.download_btn_flex button:first-child.active{
+    background-color: black;
+}
+
+.download_btn_flex button:last-child{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== register.html ==================== */
+/* ===================== REGISTER SECTION ==================== */
+.register_section{
+    width: 80%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.register_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px;
+    text-align: center;
+}
+
+.register_section > p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.register_section > div{
+    padding: 20px 0;
+}
+
+.register_section > div h3{
+    font-size: var(--font-md);
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+.register_section > div input{
+    padding: 15px;
+    border: none;
+    background-color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.register_section > div:nth-of-type(3){
+    text-align: right;
+}
+
+.register_section > div:nth-of-type(3) button{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+.register_section > div:nth-of-type(7){
+    text-align: center;
+}
+
+.register_section > div:nth-of-type(7) button{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== dashboard.html ==================== */
+/* ===================== DASHBOARD SECTION ==================== */
+.dashboard_section{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.dashboard_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.dashboard_flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    margin: 30px 0;
+}
+
+.dashboard_left,
+.dashboard_right{
+    flex: 1;
+}
+
+.dashboard_left h2{
+    font-size: var(--font-md);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.dashboard_left p{
+    font-size: var(--font-sl);
+    font-weight: 400;
+    padding: 10px 0;
+    color: var(--primary-color);
+    line-height: 1.6;
+}
+
+.dashboard_left button{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-sl);
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.dashboard_right img{
+    width: 100%;
+}
+
+@media (max-width: 767px){
+    .dashboard_section{
+        width: 95%;
+    }
+    .dashboard_flex{
+        flex-direction: column;
+    }
+}
+
+/* ===================== edit_application.html ==================== */
+/* ===================== EDIT SECTION ==================== */
+.edit_section{
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.edit_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.edit_container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.edit_container > div{
+    padding: 20px 0;
+}
+
+.edit_container h3{
+    font-size: var(--font-md);
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+.edit_container input{
+    padding: 15px;
+    border: none;
+    background-color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.edit_container > div:nth-of-type(14){
+    text-align: right;
+}
+
+.edit_container button{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+/* ===================== manage_profile.html ==================== */
+/* ===================== PROFILE SECTION ==================== */
+.profile_section{
+    width: 50%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.profile_section > h2{
+    font-size: var(--font-lg);
+    font-weight: 600;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.profile_section > div{
+    padding: 15px 0;
+}
+
+.profile_section h3{
+    font-size: var(--font-md);
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+.profile_section input{
+    padding: 15px;
+    border: none;
+    background-color: white;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.profile_section > div:nth-of-type(5){
+    text-align: right;
+}
+
+.profile_section button{
+    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: none;
+    border-radius: 5px;
+    font-size: var(--font-md);
+    font-weight: 500;
+}
+
+#manage-profile-bg-change-btn.active{
+    background-color: var(--primary-color);
+    color: white;
+}
+
+@media (max-width: 767px){
+    .profile_section{
+        width: 95%;
+    }
+}
+
+/* ===================== THE END ==================== */

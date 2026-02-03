@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Application</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-home-office-fill"></i>
+                <h2>G-E-Portal</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== APPLICATION STEPS ===================== -->
+    <section class="application_steps">
+        <div class="step">
+            <span>1</span>
+        </div>
+        <div class="line active"></div>
+        <div class="step">
+            <span>2</span>
+        </div>
+        <div class="line"></div>
+        <div class="step">
+            <span>3</span>
+        </div>
+        <div class="line"></div>
+        <div class="step">
+            <span>4</span>
+        </div>
+    </section>
+
+    <!-- ===================== APPLICATION 2 SECTION ===================== -->
+    <section class="app_2_section">
+        <h2>Address Details</h2>
+        <div class="app_2_section_container">
+            <div>
+                <h2>District</h2>
+                <div class="application_dropdown">
+                    <div class="dropdown_input">
+                        <input type="text" placeholder="Select District" readonly>
+                        <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                    </div>
+                    <div class="dropdown_options">
+                        <div class="option">Thoothukudi</div>
+                        <div class="option">Thirunelveli</div>
+                        <div class="option">Madurai</div>
+                        <div class="option">Karoor</div>
+                        <div class="option">Viruthunagar</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2>Taluk</h2>
+                <div class="application_dropdown">
+                    <div class="dropdown_input">
+                        <input type="text" placeholder="Select Taluk" readonly>
+                        <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                    </div>
+                    <div class="dropdown_options">
+                        <div class="option">Ettayapuram</div>
+                        <div class="option">Vilathikulam</div>
+                        <div class="option">Kovilpatti</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2>Village/City</h2>
+                <div class="application_dropdown">
+                    <div class="dropdown_input">
+                        <input type="text" placeholder="Select Village/City" readonly>
+                        <span class="arrow"><i class="ri-arrow-down-s-line"></i></span>
+                    </div>
+                    <div class="dropdown_options">
+                        <div class="option">Masarpatti</div>
+                        <div class="option">Melakaranthai</div>
+                        <div class="option">Kelakaranthai</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2>Full Address</h2>
+                <textarea rows="7" placeholder="" data-input="1/205,masarpatti,masarpatti(po),Ettayapuram (tk),thoothukudi(dist),pincode-626202" class="input_placeholder_change"></textarea>
+            </div>
+            <div>
+                <h2>Pincode</h2>
+                <input type="number" placeholder="Enter Pincode" data-input="626202" class="input_placeholder_change">
+            </div>
+            <div class="app_section_btn_flex">
+                <button onclick="window.location.href='application_step_1.html'">Previous</button>
+                <button onclick="window.location.href='application_step_3.html'">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div>
+            <h2>Terms of Service</h2>
+            <h2>Privacy Policy</h2>
+            <h2>Accessibility</h2>
+        </div>
+        <div>
+            <h2>© 2024 Ration Card Services. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Application</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-home-office-fill"></i>
+                <h2>G-E-Portal</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== DOWNLOAD SECTION ===================== -->
+    <section class="download_section">
+        <h2>Download Ration Card</h2>
+        <div class="download_container">
+            <div class="download_left">
+                <img src="assets/download_ration_card_image.png" alt="Download Ration Card Image">
+            </div>
+            <div class="download_right">
+                <p>Application Status</p>
+                <h2>Application Number: RC2024001234</h2>
+                <p>Applicant Name: Priya Sharma</p>
+                <p>Application Date: 2024-07-20</p>
+                <button>Current Status: Approved</button>
+            </div>
+        </div>
+        <div class="download_btn_flex">
+            <button id="download-btn-txt-change">Download PDF</button>
+            <button>Print</button>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div>
+            <h2>Terms of Service</h2>
+            <h2>Privacy Policy</h2>
+            <h2>Accessibility</h2>
+        </div>
+        <div>
+            <h2>© 2024 Ration Card Services. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

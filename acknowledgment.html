@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Application</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_left" onclick="window.location.href='index.html'">
+                <i class="ri-home-office-fill"></i>
+                <h2>G-E-Portal</h2>
+            </div>
+            <div class="header_right">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== ACKNOWLEDGMENT SECTION 1 ===================== -->
+    <section class="acknowledgment_section_1">
+        <h2>Acknowledgment</h2>
+        <h3>Application Submitted Successfully</h3>
+        <p>Your ration card application has been received successfully.</p>
+        <div class="acknowledgment_section_1_container">
+            <div class="acknowledgment_section_1_left">
+                <h2>Application Details</h2>
+                <p>Application Number: RC2025XXXX</p>
+                <p>Applicant Name: Sarah Johnson</p>
+                <p>Application Type: New Ration Card</p>
+                <p>Submission Date: 15/07/2024</p>
+                <p>Current Status: Under Verification</p>
+            </div>
+            <div class="acknowledgment_section_1_right">
+                <img src="assets/ackknowledgement_image.png" alt="Acknowledgment Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ACKNOWLEDGMENT SECTION 2 ===================== -->
+    <section class="acknowledgment_section_2">
+        <h2>Next Steps</h2>
+        <div class="acknowledgment_section_2_flex">
+            <input type="radio">
+            <h3>Your application will be verified by the concerned authority.</h3>
+        </div>
+        <div class="acknowledgment_section_2_flex">
+            <input type="radio">
+            <h3>Field verification may be conducted if required.</h3>
+        </div>
+        <div class="acknowledgment_section_2_flex">
+            <input type="radio">
+            <h3>You will be notified once the status is updated.</h3>
+        </div>
+        <p>Please keep your Application Number for future reference.</p>
+        <div class="acknowledgment_section_2_flex_1">
+            <button>View Application Status</button>
+            <button onclick="window.location.href='submitted.html'">Download Acknowledgment (PDF)</button>
+            <button onclick="window.location.href='index.html'">Go to Home</button>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div>
+            <h2>Terms of Service</h2>
+            <h2>Privacy Policy</h2>
+            <h2>Accessibility</h2>
+        </div>
+        <div>
+            <h2>© 2024 Ration Card Services. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>
